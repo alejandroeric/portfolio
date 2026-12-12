@@ -26,3 +26,12 @@ Push a `main` = deploy automático — confirmar antes de pushear.
 
 - Panel de noticias por ticker — via RSS de Yahoo Finance + proxy allorigins.win
 - Panel de earnings por ticker — via SEC EDGAR XBRL API (sin key, User-Agent requerido: "Eric Nofal alejoanton@hotmail.com")
+
+## Skills relevantes
+
+- `/frontend-design` — mejoras de UI/UX, paletas, layout
+- `/agent-browser` — testing automatizado en GitHub Pages
+- `/dataviz` — gráficos de precios, señales y análisis visual
+- `/setup-audit` — audita el entorno completo de Claude Code (skills, hooks, MCPs, memoria)
+- `/find-skills` — busca e instala skills del ecosistema para este proyecto
+- `/proactive-agent` — arquitectura proactiva; ayuda a mantener contexto entre sesiones
